@@ -1,8 +1,11 @@
 {
-  "name": "mcp-github-server",
+  "name": "@iflow-mcp/github-review-mcp",
   "version": "1.0.0",
   "description": "MCP server for GitHub API interactions - PR analysis, file content, and review posting",
   "main": "src/hosted.js",
+  "bin": {
+    "github-review-mcp": "src/index.js"
+  },
   "type": "module",
   "scripts": {
     "start": "node src/hosted.js",
